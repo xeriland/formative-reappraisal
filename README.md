@@ -5,7 +5,11 @@
 **Developed by Timothy J. Xeriland, PhD**
 
 *Artificial Intelligence | Educational Psychology | Human–AI Interaction | Emotion Regulation | Intelligent Learning Systems*
-
+<p align="center">
+  <img src="Formative_Reappraisal_Preview_1280x640.jpg"
+       alt="Formative Reappraisal"
+       width="700">
+</p>
 ---
 
 ## Research Overview
