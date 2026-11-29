@@ -1,79 +1,80 @@
-# Cross-Cultural Formative Reappraisal
+# Formative Reappraisal
 
-### A Collaborative Framework for Culturally Adaptive AI-Supported Emotion Regulation and Learner Re-Engagement
+### An Emotion-Regulation Framework for Addressing Disengagement and Supporting Re-Engagement
+
+**Developed by Timothy J. Xeriland, PhD**
 
 *Artificial Intelligence | Educational Psychology | Human–AI Interaction | Emotion Regulation | Intelligent Learning Systems*
 
 ---
 
-## Project Overview
+## Research Overview
 
-This research project examines the intersection of artificial intelligence, emotion regulation, human–AI interaction, and cross-cultural learning. Its central focus is **Formative Reappraisal**, an emotion-regulation approach developed by Timothy J. Xeriland to address disengagement and support re-engagement in learning environments.
+**Formative Reappraisal** is an emotion-regulation approach developed by Timothy J. Xeriland to address disengagement and support re-engagement in learning environments.
 
-The project extends earlier research on formative reappraisal in intelligent tutoring systems (ITS) by examining how interventions can be adapted to different cultural and educational contexts.
+The framework originated in doctoral research examining how intelligent tutoring systems could recognize student disengagement and respond with interventions designed to help learners return to productive learning activities.
 
-The research emphasizes the development of practical, culturally responsive approaches to detecting disengagement and delivering adaptive psychological interventions within intelligent learning environments.
+Formative Reappraisal draws on psychological theories of emotion regulation and applies them to the challenges of learning, motivation, and engagement. Subsequent research has extended the framework to cross-cultural learning environments, adaptive psychological interventions, and emotionally informed artificial intelligence.
 
-## Origins and Development
+## 1. Foundational Research — Michigan State University (2018)
 
-Formative Reappraisal was originally developed and investigated as part of doctoral research completed at Michigan State University in 2018.
+### Intelligent Tutor Systems Addressing Student Disengagement: Adding Formative Reappraisal to Enhance Engagement and Learning
 
-**Foundational Research**
+Formative Reappraisal was originally developed and empirically investigated as part of doctoral research completed at Michigan State University in 2018.
+
+The investigation involved 136 U.S. community-college students completing geometry-based instructional activities within an intelligent tutoring environment.
+
+Two forms of formative reappraisal were investigated:
+
+| Intervention | Description |
+|---|---|
+| Utility-Value Reappraisal | Encouraging learners to reconsider the value, usefulness, and relevance of a learning activity. |
+| Cognitive-Challenge Reappraisal | Encouraging learners to reinterpret difficulty as a natural and productive component of learning. |
+
+### Research Findings
+
+The original investigation provided empirical support for the incorporation of formative reappraisal into intelligent tutoring systems.
+
+Key findings included:
+
+- Improvements in behavioral engagement during the initial round of instruction.
+- Improvements in affective engagement during the initial round of instruction.
+- Higher post-test performance among students receiving formative reappraisal relative to the control condition.
+- No significant interaction between formative reappraisal and initial geometry comprehension.
+
+The initial improvements in engagement did not persist across subsequent instructional rounds, identifying an important direction for further research.
+
+### Research Publication
 
 Xeriland, T. J. (2018). *Intelligent Tutor Systems Addressing Student Disengagement: Adding Formative Reappraisal to Enhance Engagement and Learning.*
 
-[Doctoral Dissertation — Michigan State University](https://d.lib.msu.edu/etd/16416)
+Doctoral Dissertation, Michigan State University.
 
-The original investigation examined the incorporation of two forms of formative reappraisal into intelligent tutoring systems:
+[Access Doctoral Dissertation](https://d.lib.msu.edu/etd/16416)
 
-- **Utility-Value Reappraisal:** Encouraging learners to reconsider the value and relevance of a learning activity.
-- **Cognitive-Challenge Reappraisal:** Encouraging learners to reinterpret difficulty as a natural and productive component of learning.
+## 2. International Research and Cultural Adaptation — Shanghai, China (2021–2022)
 
-The findings provided empirical support for the use of formative reappraisal to enhance student engagement and learning.
+### Detecting and Resolving Disengagement in Context: A Framework for Culturally Adaptive AI-Supported Emotion Regulation
 
-## International Research and Academic Collaboration
+The cross-cultural extension of Formative Reappraisal was initiated during a competitive, institutionally funded international academic collaboration sabbatical in Shanghai, China (2021–2022), supported by Dallas College.
 
-The cross-cultural extension of this research was initiated during a competitive, institutionally funded international academic collaboration sabbatical in Shanghai, China (2021–2022), supported by Dallas College.
+The project extended the original U.S. investigation by examining culturally responsive approaches to disengagement detection, emotion regulation, and learner re-engagement in intelligent tutoring systems.
 
-The project focused on developing a collaborative framework for culturally responsive AI-supported emotion regulation interventions, with particular emphasis on:
+### Research Framework
 
-- Adapting formative reappraisal protocols to local educational contexts.
-- Establishing shared methodological and measurement protocols.
-- Identifying behavioral and affective indicators of disengagement.
-- Integrating adaptive interventions into existing intelligent tutoring environments.
-- Examining learner engagement and learning outcomes across cultural contexts.
+The collaborative framework focused on three primary components:
 
-## Culturally Adaptive Formative Reappraisal Framework
+- **Disengagement Detection:** Identifying potential disengagement through system-generated behavioral indicators.
+- **Cultural Adaptation:** Adapting the language and emphasis of formative reappraisal interventions to local educational contexts.
+- **Adaptive Intervention:** Delivering utility-value or cognitive-challenge formative reappraisal when potential disengagement is identified.
 
-The framework consists of three primary components:
+### Preliminary Empirical Investigation
 
-| Component | Description |
-|---|---|
-| Disengagement Detection | Identification of potential disengagement using system-generated interaction logs, including inactivity, response latency, and repeated errors without progress. |
-| Cultural Adaptation | Modification of intervention language and emphasis to reflect local cultural and educational contexts. |
-| Adaptive Intervention | Delivery of utility-value or cognitive-challenge formative reappraisal when potential disengagement is identified. |
+The preliminary research materials describe a modified replication of the original U.S. investigation involving 108 Chinese university students completing a geometry-based instructional module.
 
-The framework emphasizes the use of interaction data already available within intelligent tutoring systems, reducing the need for physiological sensors, cameras, or complex multimodal detection systems.
-
-## Preliminary Empirical Investigation
-
-The recovered research materials describe a modified replication of the original U.S. community-college investigation involving 108 Chinese university students enrolled in a first-year quantitative reasoning course.
-
-Participants completed a geometry-based instructional module under one of three experimental conditions:
-
-- Utility-value formative reappraisal
-- Cognitive-challenge formative reappraisal
-- No-treatment control
-
-The investigation examined three primary outcome areas:
-
-- **Behavioral Engagement:** Time on task and idle episodes.
-- **Affective Engagement:** Students' self-reported engagement following instruction.
-- **Learning Outcomes:** Performance gains on a geometry assessment.
+The investigation examined behavioral engagement, affective engagement, and learning outcomes across three experimental conditions.
 
 ### Preliminary Findings
-
-The recovered research report provides the following descriptive results:
 
 | Outcome | Utility-Value | Cognitive-Challenge | Control |
 |---|---:|---:|---:|
@@ -81,38 +82,46 @@ The recovered research report provides the following descriptive results:
 | Affective engagement (1–7) | 4.8 | 4.8 | 4.2 |
 | Mean geometry quiz gain | 2.4 | 2.8 | 1.2 |
 
-The preliminary findings suggest that both forms of culturally adapted formative reappraisal may enhance engagement and learning relative to the control condition.
+Preliminary findings suggest that both forms of culturally adapted formative reappraisal may enhance engagement and learning relative to the control condition.
 
 The relative effectiveness of the two interventions across cultural contexts represents an area for further investigation.
 
-## Research Reports and Publications
-
-### Foundational Research (2018)
-
-Xeriland, T. J. (2018). *Intelligent Tutor Systems Addressing Student Disengagement: Adding Formative Reappraisal to Enhance Engagement and Learning.*
-
-[Doctoral Dissertation](https://d.lib.msu.edu/etd/16416)
-
-### International Research Extension
+### Research Documentation
 
 *Detecting and Resolving Disengagement in Context: A Framework for Culturally Adaptive AI-Supported Emotion Regulation.*
 
 Preliminary Technical Research Report — In Preparation.
 
-## Repository Contents
+The international research framework, methodological documentation, statistical analyses, and supporting materials are being consolidated in the companion **Cross-Cultural-Formative-Reappraisal** repository.
 
-This repository is being developed to consolidate the research materials, methodological documentation, computational analyses, and scholarly products associated with the project.
+## 3. Continuing Research and Theoretical Development
 
-Planned repository contents include:
+Current research extends Formative Reappraisal beyond its original application in intelligent tutoring systems toward a broader understanding of adaptive emotion regulation.
 
-- Conceptual frameworks and diagrams
-- Research methodology and measurement protocols
-- Research data, subject to applicable sharing permissions
-- Python-based statistical analyses
-- Reproducible research findings
-- Technical research reports
-- Academic presentation materials
-- Supporting figures and documentation
+Areas of continuing investigation include:
+
+- The theoretical development of Formative Reappraisal as an adaptive emotion-regulation approach.
+- AI-supported formative reappraisal and academic performance.
+- Computational approaches to detecting disengagement.
+- Culturally responsive psychological interventions.
+- The persistence of re-engagement following adaptive interventions.
+- Applications of formative reappraisal beyond mathematics instruction.
+
+Additional research publications, technical reports, and empirical investigations will be incorporated into this repository as they become available.
+
+## Theoretical Foundations
+
+Formative Reappraisal brings together several related areas of psychological and educational research:
+
+| Research Area | Contribution to the Framework |
+|---|---|
+| Emotion Regulation | Understanding and influencing emotional responses to challenging experiences. |
+| Cognitive Reappraisal | Reconsidering the meaning or interpretation of an experience. |
+| Student Disengagement | Examining cognitive, emotional, and behavioral processes associated with withdrawal from learning. |
+| Adaptive Intervention | Developing responses appropriate to the learner and situation. |
+| Re-Engagement | Supporting a return to productive activity following difficulty or disengagement. |
+
+The framework is particularly relevant to the development of intelligent systems capable of responding to the emotional and cognitive dimensions of human behavior.
 
 ## Research Applications
 
@@ -126,17 +135,18 @@ Planned repository contents include:
 - Affective and attentional computing
 - Student engagement and persistence
 
-## Ongoing Research
+## Repository Development
 
-Future research will examine the persistence of formative reappraisal effects across multiple instructional sessions, the perceived appropriateness of culturally adapted interventions, and the application of the framework to additional subject areas.
+This repository serves as a central resource for the theoretical development, empirical foundations, and continuing scholarly investigation of Formative Reappraisal.
 
-Additional statistical analyses, methodological documentation, and scholarly publications will be incorporated as the research develops.
+Repository materials will include:
 
-## Project Status
-
-**Preliminary Research Documentation — Ongoing Development**
-
-Original research materials are currently being organized, reviewed, and consolidated. Additional documentation, verified statistical analyses, contributor information, and publication references will be incorporated as the project develops.
+- Foundational research publications
+- Conceptual frameworks and diagrams
+- Research reports and scholarly manuscripts
+- Research instruments and experimental materials
+- Computational demonstrations
+- Links to associated empirical research repositories
 
 ---
 
@@ -148,4 +158,4 @@ His work spans human–AI interaction, cognitive and affective psychology, quant
 
 ---
 
-*Formative Reappraisal was developed by Timothy J. Xeriland as part of his doctoral research investigating student disengagement in intelligent tutoring systems. The present project extends that research through international academic collaboration and the development of culturally adaptive interventions.*
+*Formative Reappraisal was developed by Timothy J. Xeriland as part of his doctoral research investigating student disengagement in intelligent tutoring systems.*
